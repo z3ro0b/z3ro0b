@@ -2,7 +2,7 @@
 <!-- ║                         HEADER BANNER                          ║ -->
 <!-- ╚══════════════════════════════════════════════════════════════╝ -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=200&color=gradient&customColorList=12,14,16,17,11&text=z3ro0b&fontSize=70&fontColor=00FF00&animation=fadeIn&fontAlignY=40&desc=Abdulrahman%20Zourob%20%7C%20Web%20Application%20Pentester%20%7C%20Bug%20Bounty%20Hunter&descSize=18&descAlignY=65" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=200&color=gradient&customColorList=12,14,16,17,11&text=z3r0xb&fontSize=70&fontColor=00FF00&animation=fadeIn&fontAlignY=40&desc=Abdulrahman%20Zourob%20%7C%20Web%20Application%20Pentester%20%7C%20Bug%20Bounty%20Hunter&descSize=18&descAlignY=65" width="100%" />
 </div>
 
 <!-- Typing banner -->
